@@ -1,6 +1,6 @@
 /** Find open tabs by the guest name written on them. */
 
-const GUEST_NAME = /^([a-zA-Z]+\s?)*$/;
+const GUEST_NAME = /^(?:[a-zA-Z]+(?:\s[a-zA-Z]+)*\s?)?$/;
 
 export function isGuestName(text) {
   return GUEST_NAME.test(text);
