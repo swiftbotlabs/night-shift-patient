@@ -28,5 +28,5 @@ export function isSettled(order) {
 
 /** The suggested tip printed under the total, rounded to cents. */
 export function tipFor(total, percent) {
-  return total * percent / 100;
+  return Math.round(total * percent) / 100;
 }
