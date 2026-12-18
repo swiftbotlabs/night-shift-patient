@@ -7,5 +7,5 @@ export function boardPrices(items) {
 
 /** The cheapest drink on the menu, for the "deal of the night" line. */
 export function cheapest(items) {
-  return boardPrices(items)[0];
+  return Math.min(...items.map((item) => item.price));
 }
