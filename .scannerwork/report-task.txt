@@ -1,0 +1,6 @@
+organization=swiftbotlabs
+projectKey=swiftbotlabs_night-shift-patient
+serverUrl=https://sonarcloud.io
+dashboardUrl=https://sonarcloud.io/dashboard?id=swiftbotlabs_night-shift-patient
+ceTaskId=AaKHUe7haNQeS-aslHbU
+ceTaskUrl=https://sonarcloud.io/api/ce/task?id=AaKHUe7haNQeS-aslHbU
