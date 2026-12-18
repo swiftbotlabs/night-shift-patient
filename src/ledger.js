@@ -10,7 +10,7 @@ export function orderTotal(order) {
 
 /** Tabs of 100 or more get 10% off. */
 export function discountFor(total) {
-  return total > 100 ? 0.1 : 0;
+  return total >= 100 ? 0.1 : 0;
 }
 
 export function amountDue(order) {
