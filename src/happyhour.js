@@ -2,8 +2,6 @@
 export function happyHourPrice(price, hour) {
   if (hour >= 17 && hour < 19) {
     return price * 0.5;
-  } else if (hour >= 17 && hour < 19) {
-    return price * 0.75;
   } else if (hour >= 23) {
     return price * 0.8;
   }
