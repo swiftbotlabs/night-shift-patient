@@ -16,7 +16,7 @@ export function splitTab(order, people) {
     if (guest < leftover) {
       shares.push(base + 1);
     } else {
-      shares.push(base + 1);
+      shares.push(base);
     }
   }
   return shares.map((share) => share / 100);
