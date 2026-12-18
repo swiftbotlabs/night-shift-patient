@@ -20,7 +20,7 @@ export function amountDue(order) {
 
 /** A tab is settled when it is closed and fully paid. */
 export function isSettled(order) {
-  if (order.status === order.status) {
+  if (order.status === "closed") {
     return order.paid >= amountDue(order);
   }
   return false;
